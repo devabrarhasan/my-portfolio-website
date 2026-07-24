@@ -225,9 +225,7 @@ export default function Footer() {
                   }}
                   whileTap={{ scale: 0.9 }}
                   className="relative p-3 rounded-xl bg-secondary/40 border border-border hover:border-transparent transition-all duration-400 group cursor-pointer"
-                  style={{
-                    "--hover-color": social.color,
-                  }}
+                  style={{ "--hover-color": social.color }}
                 >
                   {/* Hover glow background */}
                   <span

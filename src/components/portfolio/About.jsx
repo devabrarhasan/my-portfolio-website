@@ -276,28 +276,13 @@ export default function About() {
               <span className="text-foreground font-medium">
                 Full Stack Developer
               </span>{" "}
-              with 1+ year of hands-on experience building modern, scalable web
-              applications. My journey started with a curiosity about how
-              websites work, and it quickly grew into a deep love for creating
-              beautiful, functional digital experiences.
-            </p>
-            <p className="text-muted-foreground leading-relaxed text-base md:text-lg">
-              I specialize in building applications with{" "}
-              <span className="text-[#00b4d8] font-medium">HTML</span>,{" "}
-              <span className="text-[#7c3aed] font-medium">CSS</span>,{" "}
-              <span className="text-[#f72585] font-medium">JavaScript</span>,{" "}
-              <span className="text-[#00b4d8] font-medium">React</span>,{" "}
-              <span className="text-[#7c3aed] font-medium">Next.js</span>, and{" "}
-              <span className="text-[#f72585] font-medium">Node.js</span>, with
-              a strong focus on performance, accessibility, and clean code. I
-              believe great software is not just about writing code &mdash;
-              it&apos;s about solving real problems for real people.
-            </p>
-            <p className="text-muted-foreground leading-relaxed text-base md:text-lg">
-              When I&apos;m not coding, you can find me exploring new
-              technologies, contributing to open-source projects, or sharing my
-              knowledge through tech blog posts and community meetups. I&apos;m
-              always eager to learn and take on new challenges.
+              with 1+ year of hands-on experience building modern, scalable web applications. I specialize in{" "}
+              <span className="text-[#00b4d8] font-medium">Next.js</span>,{" "}
+              <span className="text-[#7c3aed] font-medium">React</span>,{" "}
+              <span className="text-[#f72585] font-medium">Node.js</span>,{" "}
+              <span className="text-[#00b4d8] font-medium">Express.js</span>, and{" "}
+              <span className="text-[#7c3aed] font-medium">MongoDB</span>{" "}
+              to create performant, accessible, and clean digital experiences that solve real problems for real people.
             </p>
 
             {/* Info grid */}

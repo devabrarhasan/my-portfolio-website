@@ -18,33 +18,33 @@ const GithubIcon = ({ size = 16, className = "" }) => (
 
 const projects = [
   {
-    title: "DigiTools Platform",
+    title: "LegalEase",
     description:
-      "A comprehensive digital tools platform offering a suite of online utilities — from image converters and code formatters to SEO analyzers and JSON validators. Built with a modern, responsive interface for seamless productivity.",
-    image: "/project-digitools.png",
-    tags: ["Next.js", "React", "Tailwind CSS", "Node.js", "API"],
-    liveUrl: "https://abrar-digitools-platform.netlify.app/",
-    githubUrl: "https://github.com/abrar12678/digitools-platform",
+      "A professional legal services platform connecting users with legal professionals. Features secure authentication via Better Auth with MongoDB, polished Framer Motion animations, responsive layout with Tailwind CSS 4, and real-time toast notifications.",
+    image: "/project-legalease.png",
+    tags: ["Next.js", "React", "MongoDB", "Better Auth", "Framer Motion"],
+    liveUrl: "https://legal-ease-client.vercel.app",
+    githubUrl: "https://github.com/abrar12678/legal-ease-client",
     featured: true,
   },
   {
-    title: "QurbaniHut",
+    title: "CookMate AI",
     description:
-      "A full-featured platform for managing Qurbani services with animal listings, booking system, payment integration, and admin dashboard. Designed to simplify the Qurbani process during Eid with seamless user experience.",
-    image: "/project-qurbanihut.png",
-    tags: ["Next.js", "MongoDB", "Tailwind CSS", "Express.js", "Auth"],
-    liveUrl: "https://a-08-qurbanihut.vercel.app/",
-    githubUrl: "https://github.com/abrar12678/A-08-QurbaniHut",
+      "An AI-powered recipe management platform with intelligent recipe generation, instant nutrition analysis from food photos, interactive exploration with custom filtering, user reviews & ratings, and an admin dashboard with interactive Recharts analytics.",
+    image: "/project-cookmate.png",
+    tags: ["Next.js", "React", "TanStack Query", "Recharts", "Tailwind CSS"],
+    liveUrl: "https://cookmate-client.vercel.app",
+    githubUrl: "https://github.com/abrar12678/cookmate-client",
     featured: true,
   },
   {
-    title: "Payoo Mobile Bank",
+    title: "DriveFleet",
     description:
-      "A modern mobile banking simulation with real-time transaction tracking, balance management, agent system, and responsive dashboard. Features REST API integration with a clean, intuitive interface.",
-    image: "/project-payoo.png",
-    tags: ["React", "Tailwind CSS", "JavaScript", "REST API", "Responsive"],
-    liveUrl: "https://abrar12678.github.io/project-payoo-mobile-bank/",
-    githubUrl: "https://github.com/abrar12678/project-payoo-mobile-bank",
+      "A premium vehicle rental platform with car browsing, booking system, and add-car management. Features secure Better Auth authentication with MongoDB, responsive HeroUI components, toast notifications, and a polished dark-themed UI built with Next.js 16 and Tailwind CSS 4.",
+    image: "/project-drivefleet.png",
+    tags: ["Next.js", "React", "MongoDB", "Better Auth", "HeroUI"],
+    liveUrl: "https://drivefleet-client.vercel.app",
+    githubUrl: "https://github.com/abrar12678/drivefleet-client",
     featured: true,
   },
 ];

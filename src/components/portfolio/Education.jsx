@@ -30,7 +30,7 @@ const educationData = [
     location: "Remote",
     period: "2024 - Present",
     description:
-      "Completed extensive self-study in full stack web development through online courses, documentation, and hands-on project building. Mastered HTML, CSS, JavaScript, React, Next.js, Node.js, Express.js, and MongoDB through real-world projects.",
+      "Completed extensive self-study in full stack web development through online courses, documentation, and hands-on project building. Mastered Next.js, React, TypeScript, Node.js, Express.js, and MongoDB through real-world projects.",
     highlights: [
       "1+ Year of Practice",
       "10+ Projects Built",

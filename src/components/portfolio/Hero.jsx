@@ -3,7 +3,7 @@
 import { useRef, useEffect, useState, useCallback } from "react";
 import { motion } from "framer-motion";
 import gsap from "gsap";
-import { ArrowDown, Download, Globe, Link2, Mail } from "lucide-react";
+import { ArrowDown, Download, Mail } from "lucide-react";
 
 /* ------------------------------------------------------------------ */
 /*  Custom SVG Social Icons                                            */
@@ -168,8 +168,6 @@ export default function Hero() {
   const imageRef = useRef(null);
   const socialsRef = useRef(null);
   const cursorGlowRef = useRef(null);
-
-  const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
 
   const handleMouseMove = useCallback((e) => {
     if (cursorGlowRef.current) {

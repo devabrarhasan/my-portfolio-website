@@ -129,7 +129,7 @@ export default function Footer() {
                 <span className="w-8 h-8 rounded-lg bg-[#00b4d8]/10 flex items-center justify-center flex-shrink-0 group-hover:bg-[#00b4d8]/20 group-hover:shadow-[0_0_15px_rgba(0,180,216,0.2)] transition-all duration-300">
                   <MailIcon size={14} className="text-[#00b4d8]" />
                 </span>
-                programmer.ab.etarnity@gmail.com
+                <span className="font-mono text-xs">programmer.ab.etarnity@gmail.com</span>
               </motion.a>
               <motion.a
                 href="https://wa.me/8801912188976"
@@ -141,7 +141,7 @@ export default function Footer() {
                 <span className="w-8 h-8 rounded-lg bg-[#25d366]/10 flex items-center justify-center flex-shrink-0 group-hover:bg-[#25d366]/20 group-hover:shadow-[0_0_15px_rgba(37,211,102,0.2)] transition-all duration-300">
                   <WhatsAppIcon size={14} className="text-[#25d366]" />
                 </span>
-                +880 1912-188976
+                <span className="font-mono text-xs">+880 1912-188976</span>
               </motion.a>
             </div>
           </motion.div>
@@ -226,8 +226,7 @@ export default function Footer() {
                   whileTap={{ scale: 0.9 }}
                   className="relative p-3 rounded-xl bg-secondary/40 border border-border hover:border-transparent transition-all duration-400 group cursor-pointer"
                   style={{
-                    // @ts-ignore
-                    ["--hover-color"]: social.color,
+                    "--hover-color": social.color,
                   }}
                 >
                   {/* Hover glow background */}

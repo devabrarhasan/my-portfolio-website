@@ -26,6 +26,23 @@ export const metadata = {
     "Portfolio",
   ],
   authors: [{ name: "Md Abrar Hasan" }],
+  openGraph: {
+    title: "Md Abrar Hasan | Full Stack Developer",
+    description: "Full Stack Developer Portfolio - Building modern web experiences with React, Next.js, Node.js and cutting-edge technologies",
+    url: "https://my-portfolio-website-liart-alpha-30.vercel.app",
+    siteName: "Md Abrar Hasan Portfolio",
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Md Abrar Hasan | Full Stack Developer",
+    description: "Full Stack Developer Portfolio - Building modern web experiences with React, Next.js, Node.js and cutting-edge technologies",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({ children }) {

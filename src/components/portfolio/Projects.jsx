@@ -186,19 +186,23 @@ export default function Projects() {
 
                 {/* Tags */}
                 <div className="flex flex-wrap gap-2 mb-5">
-                  {project.tags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="px-3 py-1 rounded-lg text-xs font-medium transition-all duration-300 hover:scale-105 cursor-default"
-                      style={{
-                        background: "rgba(0, 180, 216, 0.1)",
-                        color: "#5cd8ec",
-                        border: "1px solid rgba(0, 180, 216, 0.15)",
-                      }}
-                    >
-                      {tag}
-                    </span>
-                  ))}
+                  {project.tags.map((tag, tagIdx) => {
+                    const tagColors = ["#00b4d8", "#7c3aed", "#f72585", "#64ffda", "#ffbe0b"];
+                    const tagColor = tagColors[tagIdx % tagColors.length];
+                    return (
+                      <span
+                        key={tag}
+                        className="px-3 py-1 rounded-lg text-xs font-medium transition-all duration-300 hover:scale-105 cursor-default"
+                        style={{
+                          background: `${tagColor}15`,
+                          color: tagColor,
+                          border: `1px solid ${tagColor}25`,
+                        }}
+                      >
+                        {tag}
+                      </span>
+                    );
+                  })}
                 </div>
 
                 {/* Action Buttons */}

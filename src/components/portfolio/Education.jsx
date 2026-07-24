@@ -314,19 +314,6 @@ export default function Education() {
         </div>
       </div>
 
-      {/* ===== Gradient border animation keyframes ===== */}
-      <style jsx global>{`
-        @property --gradient-angle {
-          syntax: "<angle>";
-          initial-value: 0deg;
-          inherits: false;
-        }
-        @keyframes border-spin {
-          to {
-            --gradient-angle: 360deg;
-          }
-        }
-      `}</style>
     </section>
   );
 }

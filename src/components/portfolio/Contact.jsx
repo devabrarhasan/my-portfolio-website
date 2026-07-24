@@ -82,6 +82,7 @@ function FloatingInput({
 export default function Contact() {
   const sectionRef = useRef(null);
   const isInView = useInView(sectionRef, { once: true, margin: "-100px" });
+  const [isMsgFocused, setIsMsgFocused] = useState(false);
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -374,11 +375,13 @@ export default function Contact() {
                       "rgba(0, 180, 216, 0.4)";
                     e.currentTarget.style.boxShadow =
                       "0 0 0 1px rgba(0, 180, 216, 0.3), 0 0 20px rgba(0, 180, 216, 0.08)";
+                    setIsMsgFocused(true);
                   }}
                   onBlur={(e) => {
                     e.currentTarget.style.borderColor =
                       "rgba(255, 255, 255, 0.1)";
                     e.currentTarget.style.boxShadow = "none";
+                    setIsMsgFocused(false);
                   }}
                 />
                 <label
@@ -392,8 +395,7 @@ export default function Contact() {
                 </label>
                 <div
                   className={`absolute bottom-0 left-1/2 -translate-x-1/2 h-px transition-all duration-500 rounded-full ${
-                    formData.message.length > 0 &&
-                    document.activeElement?.name === "message"
+                    formData.message.length > 0 && isMsgFocused
                       ? "w-3/4 opacity-100"
                       : "w-0 opacity-0"
                   }`}

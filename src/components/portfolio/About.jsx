@@ -4,7 +4,7 @@ import { useRef, useEffect, useState } from "react";
 import { motion, useInView } from "framer-motion";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { Code2, Palette, Rocket, Coffee } from "lucide-react";
+import { Code2, Palette, Rocket, Coffee, Sparkles, Trophy, Music } from "lucide-react";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -271,22 +271,58 @@ export default function About() {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="space-y-6"
           >
-            <p className="text-muted-foreground leading-relaxed text-base md:text-lg">
-              I&apos;m a passionate{" "}
-              <span className="text-foreground font-medium">
-                Full Stack Developer
-              </span>{" "}
-              with 1+ year of hands-on experience building modern, scalable web applications. I specialize in{" "}
-              <span className="text-[#00b4d8] font-medium">Next.js</span>,{" "}
-              <span className="text-[#7c3aed] font-medium">React</span>,{" "}
-              <span className="text-[#f72585] font-medium">Node.js</span>,{" "}
-              <span className="text-[#00b4d8] font-medium">Express.js</span>, and{" "}
-              <span className="text-[#7c3aed] font-medium">MongoDB</span>{" "}
-              to create performant, accessible, and clean digital experiences that solve real problems for real people.
-            </p>
+            <div className="space-y-4">
+              <p className="text-muted-foreground leading-relaxed text-base md:text-lg">
+                I&apos;m a passionate{" "}
+                <span className="text-foreground font-semibold">
+                  Full Stack Developer
+                </span>{" "}
+                with 1+ year of hands-on experience building modern, scalable web applications. My coding journey started with a deep curiosity for how digital experiences work, which quickly evolved into a dedicated passion for engineering full-stack solutions with{" "}
+                <span className="text-[#00b4d8] font-medium">Next.js</span>,{" "}
+                <span className="text-[#7c3aed] font-medium">React</span>,{" "}
+                <span className="text-[#f72585] font-medium">Node.js</span>, and{" "}
+                <span className="text-[#00b4d8] font-medium">MongoDB</span>.
+              </p>
+              <p className="text-muted-foreground leading-relaxed text-base md:text-lg">
+                I thrive on creating performant, accessible, and visually stunning digital products. I enjoy turning complex user requirements into elegant, interactive software that delivers real value.
+              </p>
+            </div>
+
+            {/* Hobbies & Interests Outside Programming */}
+            <div className="pt-4">
+              <h4 className="text-sm uppercase tracking-wider text-[#00b4d8] font-semibold mb-3 flex items-center gap-2">
+                <Sparkles size={16} /> Beyond Coding &amp; Terminal
+              </h4>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div className="p-3.5 rounded-xl bg-white/[0.03] border border-white/[0.06] hover:border-[#00b4d8]/30 transition-all duration-300">
+                  <div className="text-[#00b4d8] font-semibold text-xs mb-1 flex items-center gap-1.5">
+                    <Trophy size={14} /> Sports &amp; Football
+                  </div>
+                  <p className="text-xs text-muted-foreground leading-snug">
+                    Love playing football and staying active to keep a sharp mind.
+                  </p>
+                </div>
+                <div className="p-3.5 rounded-xl bg-white/[0.03] border border-white/[0.06] hover:border-[#7c3aed]/30 transition-all duration-300">
+                  <div className="text-[#7c3aed] font-semibold text-xs mb-1 flex items-center gap-1.5">
+                    <Palette size={14} /> Digital Art &amp; Design
+                  </div>
+                  <p className="text-xs text-muted-foreground leading-snug">
+                    Passionate about UI/UX aesthetics, color theory, and digital arts.
+                  </p>
+                </div>
+                <div className="p-3.5 rounded-xl bg-white/[0.03] border border-white/[0.06] hover:border-[#f72585]/30 transition-all duration-300">
+                  <div className="text-[#f72585] font-semibold text-xs mb-1 flex items-center gap-1.5">
+                    <Music size={14} /> Music &amp; Podcasts
+                  </div>
+                  <p className="text-xs text-muted-foreground leading-snug">
+                    Enjoy lo-fi beats while building and tuning in to tech podcasts.
+                  </p>
+                </div>
+              </div>
+            </div>
 
             {/* Info grid */}
-            <div className="about-info-grid grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+            <div className="about-info-grid grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
               {infoItems.map((info) => (
                 <motion.div
                   key={info.label}

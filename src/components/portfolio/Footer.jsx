@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname, useRouter } from "next/navigation";
 import { motion } from "framer-motion";
 import { Heart, ArrowUpRight } from "lucide-react";
 
@@ -55,13 +56,13 @@ function handleEmailClick(e) {
 const socialLinks = [
   {
     icon: GithubIcon,
-    href: "https://github.com/abrar12678",
+    href: "https://github.com/devabrarhasan",
     label: "GitHub",
     color: "#ffffff",
   },
   {
     icon: LinkedinIcon,
-    href: "https://www.linkedin.com/in/ab-webdev",
+    href: "https://www.linkedin.com/in/devabrarhasan",
     label: "LinkedIn",
     color: "#0077b5",
   },
@@ -81,8 +82,15 @@ const socialLinks = [
 ];
 
 export default function Footer() {
+  const pathname = usePathname();
+  const router = useRouter();
+
   const handleClick = (e, href) => {
     e.preventDefault();
+    if (pathname !== "/") {
+      router.push(`/${href}`);
+      return;
+    }
     document.querySelector(href)?.scrollIntoView({ behavior: "smooth" });
   };
 

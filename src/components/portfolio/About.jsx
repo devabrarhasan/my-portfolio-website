@@ -10,7 +10,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 const stats = [
   {
-    label: "Years Experience",
+    label: "Years Coding Exp.",
     value: 1,
     suffix: "+",
     icon: Rocket,
@@ -277,7 +277,7 @@ export default function About() {
                 <span className="text-foreground font-semibold">
                   Full Stack Developer
                 </span>{" "}
-                with 1+ year of hands-on experience building modern, scalable web applications. My coding journey started with a deep curiosity for how digital experiences work, which quickly evolved into a dedicated passion for engineering full-stack solutions with{" "}
+                with 1+ year of hands-on coding and project experience building modern, scalable web applications. My coding journey started with a deep curiosity for how digital experiences work, which quickly evolved into a dedicated passion for engineering full-stack solutions with{" "}
                 <span className="text-[#00b4d8] font-medium">Next.js</span>,{" "}
                 <span className="text-[#7c3aed] font-medium">React</span>,{" "}
                 <span className="text-[#f72585] font-medium">Node.js</span>, and{" "}

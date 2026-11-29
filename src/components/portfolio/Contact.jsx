@@ -282,7 +282,7 @@ export default function Contact() {
               <p className="text-xs text-muted-foreground leading-relaxed">
                 You can also find me on{" "}
                 <a
-                  href="https://github.com/abrar12678"
+                  href="https://github.com/devabrarhasan"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-[#00b4d8] hover:underline font-medium transition-colors hover:text-[#5cd8ec]"
@@ -291,7 +291,7 @@ export default function Contact() {
                 </a>{" "}
                 and{" "}
                 <a
-                  href="https://www.linkedin.com/in/ab-webdev"
+                  href="https://www.linkedin.com/in/devabrarhasan"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-[#00b4d8] hover:underline font-medium transition-colors hover:text-[#5cd8ec]"

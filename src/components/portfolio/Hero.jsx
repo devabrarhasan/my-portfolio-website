@@ -131,13 +131,13 @@ function handleEmailClick(e) {
 const socials = [
   {
     Icon: GithubIcon,
-    href: "https://github.com/abrar12678",
+    href: "https://github.com/devabrarhasan",
     label: "GitHub",
     color: "#ffffff",
   },
   {
     Icon: LinkedinIcon,
-    href: "https://www.linkedin.com/in/ab-webdev",
+    href: "https://www.linkedin.com/in/devabrarhasan",
     label: "LinkedIn",
     color: "#0077b5",
   },
@@ -452,7 +452,7 @@ export default function Hero() {
                 />
               </div>
 
-              {/* Floating Badge: 1+ Year Exp. */}
+              {/* Floating Badge: 1+ Year Coding Exp. */}
               <motion.div
                 animate={{ y: [-5, 5, -5] }}
                 transition={{
@@ -463,7 +463,7 @@ export default function Hero() {
                 className="absolute -right-2 sm:-right-6 top-4 sm:top-8 px-3 py-2 rounded-xl glass-card shadow-lg"
               >
                 <span className="text-xs font-medium flex items-center gap-1.5">
-                  <span className="text-[#00b4d8]">⚡</span> 1+ Year Exp.
+                  <span className="text-[#00b4d8]">⚡</span> 1+ Year Coding Exp.
                 </span>
               </motion.div>
 

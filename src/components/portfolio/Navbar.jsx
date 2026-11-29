@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { usePathname, useRouter } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 
 const navLinks = [
@@ -13,9 +14,21 @@ const navLinks = [
 ];
 
 export default function Navbar() {
+  const pathname = usePathname();
+  const router = useRouter();
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [activeSection, setActiveSection] = useState("home");
+  const [activeSection, setActiveSection] = useState(
+    pathname?.startsWith("/projects") ? "projects" : "home",
+  );
+
+  useEffect(() => {
+    if (pathname?.startsWith("/projects")) {
+      setActiveSection("projects");
+      return;
+    }
+    setActiveSection("home");
+  }, [pathname]);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -27,6 +40,7 @@ export default function Navbar() {
   }, []);
 
   useEffect(() => {
+    if (pathname !== "/") return;
     const sectionIds = navLinks.map((l) => l.href.replace("#", ""));
     const observers = [];
 
@@ -47,7 +61,7 @@ export default function Navbar() {
     });
 
     return () => observers.forEach((o) => o.disconnect());
-  }, []);
+  }, [pathname]);
 
   useEffect(() => {
     if (isMobileMenuOpen) {
@@ -63,6 +77,10 @@ export default function Navbar() {
   const handleClick = (e, href) => {
     e.preventDefault();
     setIsMobileMenuOpen(false);
+    if (pathname !== "/") {
+      router.push(`/${href}`);
+      return;
+    }
     const id = href.replace("#", "");
     setTimeout(() => {
       const element = document.getElementById(id);

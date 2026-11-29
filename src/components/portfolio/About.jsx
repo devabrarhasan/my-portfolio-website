@@ -25,7 +25,7 @@ const stats = [
   },
   {
     label: "Technologies",
-    value: 8,
+    value: 12,
     suffix: "+",
     icon: Palette,
     color: "#f72585",

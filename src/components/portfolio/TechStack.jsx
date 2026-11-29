@@ -8,10 +8,13 @@ import {
   SiTypescript,
   SiNodedotjs,
   SiExpress,
+  SiPhp,
   SiMongodb,
+  SiMysql,
+  SiPostgresql,
+  SiPrisma,
   SiTailwindcss,
   SiGit,
-  SiPostman,
   SiVercel,
 } from "react-icons/si";
 
@@ -84,6 +87,16 @@ const technologies = [
     color: "#ffffff",
   },
   {
+    name: "PHP",
+    category: "backend",
+    proficiency: 86,
+    level: "Advanced",
+    description:
+      "Engineering raw OOP PHP 8.2+ MVC applications, service-repository layers, and secure server-side systems.",
+    icon: SiPhp,
+    color: "#777BB4",
+  },
+  {
     name: "MongoDB",
     category: "tools",
     proficiency: 82,
@@ -92,6 +105,36 @@ const technologies = [
       "Designing flexible NoSQL database schemas with Mongoose ODM, aggregation pipelines, and indexing.",
     icon: SiMongodb,
     color: "#47A248",
+  },
+  {
+    name: "MySQL",
+    category: "tools",
+    proficiency: 85,
+    level: "Advanced",
+    description:
+      "Designing normalized relational database schemas, PDO queries, migrations, and indexed tables in MySQL.",
+    icon: SiMysql,
+    color: "#4479A1",
+  },
+  {
+    name: "PostgreSQL",
+    category: "tools",
+    proficiency: 82,
+    level: "Competent",
+    description:
+      "Building reliable relational data models with ACID compliance, complex joins, and query optimization.",
+    icon: SiPostgresql,
+    color: "#4169E1",
+  },
+  {
+    name: "Prisma",
+    category: "tools",
+    proficiency: 84,
+    level: "Advanced",
+    description:
+      "Type-safe database modeling, schema migrations, and clean relational queries with Prisma ORM.",
+    icon: SiPrisma,
+    color: "#2DD4BF",
   },
   {
     name: "Git & GitHub",

@@ -368,8 +368,8 @@ export default function Hero() {
 
               {/* Download Resume */}
               <motion.a
-                href="/MD_ABRAR__HASAN_FULL_STACK_RESUME.pdf"
-                download
+                href="/MD_Abrar_Hasan_Resume.pdf"
+                download="MD_Abrar_Hasan_Resume.pdf"
                 whileHover={{
                   scale: 1.06,
                   boxShadow:
